@@ -1,0 +1,408 @@
+2025-09-02 14:49:27,058 ERROR API call attempt 1 failed for comment: Nice Was in good condition
+Traceback (most recent call last):
+  File "C:\Users\PC\Documents\My_VsCodes\Sentiment Analysis Project\code_folder\app.py", line 118, in classify_review
+    response = client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_utils\_utils.py", line 287, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\resources\chat\completions\completions.py", line 1087, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1256, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1044, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'qwen/qwen3-coder:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Chutes'}}, 'user_id': 'user_2x5sP9DxRgy6m7TGgsyxdXbuuS8'}
+2025-09-02 14:49:32,571 ERROR API call attempt 2 failed for comment: Nice Was in good condition
+Traceback (most recent call last):
+  File "C:\Users\PC\Documents\My_VsCodes\Sentiment Analysis Project\code_folder\app.py", line 118, in classify_review
+    response = client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_utils\_utils.py", line 287, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\resources\chat\completions\completions.py", line 1087, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1256, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1044, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'qwen/qwen3-coder:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Chutes'}}, 'user_id': 'user_2x5sP9DxRgy6m7TGgsyxdXbuuS8'}
+2025-09-02 14:49:43,602 ERROR API call attempt 1 failed for comment: Not good There was no option to choose screw type or pin and the bulbs were not mixed everything was pin its useless for me
+Traceback (most recent call last):
+  File "C:\Users\PC\Documents\My_VsCodes\Sentiment Analysis Project\code_folder\app.py", line 118, in classify_review
+    response = client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_utils\_utils.py", line 287, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\resources\chat\completions\completions.py", line 1087, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1256, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1044, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'qwen/qwen3-coder:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Chutes'}}, 'user_id': 'user_2x5sP9DxRgy6m7TGgsyxdXbuuS8'}
+2025-09-02 14:49:53,902 ERROR API call attempt 1 failed for comment: okay Okay
+Traceback (most recent call last):
+  File "C:\Users\PC\Documents\My_VsCodes\Sentiment Analysis Project\code_folder\app.py", line 118, in classify_review
+    response = client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_utils\_utils.py", line 287, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\resources\chat\completions\completions.py", line 1087, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1256, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1044, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'qwen/qwen3-coder:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Chutes'}}, 'user_id': 'user_2x5sP9DxRgy6m7TGgsyxdXbuuS8'}
+2025-09-02 14:49:57,845 ERROR API call attempt 2 failed for comment: okay Okay
+Traceback (most recent call last):
+  File "C:\Users\PC\Documents\My_VsCodes\Sentiment Analysis Project\code_folder\app.py", line 118, in classify_review
+    response = client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_utils\_utils.py", line 287, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\resources\chat\completions\completions.py", line 1087, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1256, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1044, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-min. ', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '16', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1756821000000'}, 'provider_name': None}}, 'user_id': 'user_2x5sP9DxRgy6m7TGgsyxdXbuuS8'}
+2025-09-02 14:50:02,456 ERROR API call attempt 3 failed for comment: okay Okay
+Traceback (most recent call last):
+  File "C:\Users\PC\Documents\My_VsCodes\Sentiment Analysis Project\code_folder\app.py", line 118, in classify_review
+    response = client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_utils\_utils.py", line 287, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\resources\chat\completions\completions.py", line 1087, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1256, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1044, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-min. ', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '16', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1756821060000'}, 'provider_name': None}}, 'user_id': 'user_2x5sP9DxRgy6m7TGgsyxdXbuuS8'}
+2025-09-02 14:50:05,383 ERROR API call attempt 1 failed for comment: Generic Bulb Good product,on point.
+Traceback (most recent call last):
+  File "C:\Users\PC\Documents\My_VsCodes\Sentiment Analysis Project\code_folder\app.py", line 118, in classify_review
+    response = client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_utils\_utils.py", line 287, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\resources\chat\completions\completions.py", line 1087, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1256, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1044, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-min. ', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '16', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1756821060000'}, 'provider_name': None}}, 'user_id': 'user_2x5sP9DxRgy6m7TGgsyxdXbuuS8'}
+2025-09-02 14:50:10,226 ERROR API call attempt 2 failed for comment: Generic Bulb Good product,on point.
+Traceback (most recent call last):
+  File "C:\Users\PC\Documents\My_VsCodes\Sentiment Analysis Project\code_folder\app.py", line 118, in classify_review
+    response = client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_utils\_utils.py", line 287, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\resources\chat\completions\completions.py", line 1087, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1256, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1044, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'qwen/qwen3-coder:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Chutes'}}, 'user_id': 'user_2x5sP9DxRgy6m7TGgsyxdXbuuS8'}
+2025-09-02 14:50:16,028 ERROR API call attempt 3 failed for comment: Generic Bulb Good product,on point.
+Traceback (most recent call last):
+  File "C:\Users\PC\Documents\My_VsCodes\Sentiment Analysis Project\code_folder\app.py", line 118, in classify_review
+    response = client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_utils\_utils.py", line 287, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\resources\chat\completions\completions.py", line 1087, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1256, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1044, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-min. ', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '16', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1756821060000'}, 'provider_name': None}}, 'user_id': 'user_2x5sP9DxRgy6m7TGgsyxdXbuuS8'}
+2025-09-02 14:50:20,107 ERROR API call attempt 1 failed for comment: no too bright as expected It was expected to be bright
+Traceback (most recent call last):
+  File "C:\Users\PC\Documents\My_VsCodes\Sentiment Analysis Project\code_folder\app.py", line 118, in classify_review
+    response = client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_utils\_utils.py", line 287, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\resources\chat\completions\completions.py", line 1087, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1256, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1044, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'qwen/qwen3-coder:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Chutes'}}, 'user_id': 'user_2x5sP9DxRgy6m7TGgsyxdXbuuS8'}
+2025-09-02 14:50:24,353 ERROR API call attempt 2 failed for comment: no too bright as expected It was expected to be bright
+Traceback (most recent call last):
+  File "C:\Users\PC\Documents\My_VsCodes\Sentiment Analysis Project\code_folder\app.py", line 118, in classify_review
+    response = client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_utils\_utils.py", line 287, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\resources\chat\completions\completions.py", line 1087, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1256, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1044, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'qwen/qwen3-coder:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Chutes'}}, 'user_id': 'user_2x5sP9DxRgy6m7TGgsyxdXbuuS8'}
+2025-09-02 14:50:32,291 ERROR API call attempt 1 failed for comment: Disappointed It keeps blinking as the voltage fluctuates and at a point the bulb goes off and comes on again
+Traceback (most recent call last):
+  File "C:\Users\PC\Documents\My_VsCodes\Sentiment Analysis Project\code_folder\app.py", line 118, in classify_review
+    response = client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_utils\_utils.py", line 287, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\resources\chat\completions\completions.py", line 1087, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1256, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1044, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-min. ', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '16', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1756821060000'}, 'provider_name': None}}, 'user_id': 'user_2x5sP9DxRgy6m7TGgsyxdXbuuS8'}
+2025-09-02 14:50:38,876 ERROR API call attempt 1 failed for comment: very bright Got value for my money
+Traceback (most recent call last):
+  File "C:\Users\PC\Documents\My_VsCodes\Sentiment Analysis Project\code_folder\app.py", line 118, in classify_review
+    response = client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_utils\_utils.py", line 287, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\resources\chat\completions\completions.py", line 1087, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1256, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1044, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'qwen/qwen3-coder:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Chutes'}}, 'user_id': 'user_2x5sP9DxRgy6m7TGgsyxdXbuuS8'}
+2025-09-02 14:50:42,687 ERROR API call attempt 2 failed for comment: very bright Got value for my money
+Traceback (most recent call last):
+  File "C:\Users\PC\Documents\My_VsCodes\Sentiment Analysis Project\code_folder\app.py", line 118, in classify_review
+    response = client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_utils\_utils.py", line 287, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\resources\chat\completions\completions.py", line 1087, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1256, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1044, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-min. ', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '16', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1756821060000'}, 'provider_name': None}}, 'user_id': 'user_2x5sP9DxRgy6m7TGgsyxdXbuuS8'}
+2025-09-02 14:50:48,072 ERROR API call attempt 3 failed for comment: very bright Got value for my money
+Traceback (most recent call last):
+  File "C:\Users\PC\Documents\My_VsCodes\Sentiment Analysis Project\code_folder\app.py", line 118, in classify_review
+    response = client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_utils\_utils.py", line 287, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\resources\chat\completions\completions.py", line 1087, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1256, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1044, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '50', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1756857600000'}, 'provider_name': None}}, 'user_id': 'user_2x5sP9DxRgy6m7TGgsyxdXbuuS8'}
+2025-09-02 14:50:51,309 ERROR API call attempt 1 failed for comment: good Is shining ???? well
+Traceback (most recent call last):
+  File "C:\Users\PC\Documents\My_VsCodes\Sentiment Analysis Project\code_folder\app.py", line 118, in classify_review
+    response = client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_utils\_utils.py", line 287, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\resources\chat\completions\completions.py", line 1087, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1256, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1044, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-min. ', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '16', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1756821060000'}, 'provider_name': None}}, 'user_id': 'user_2x5sP9DxRgy6m7TGgsyxdXbuuS8'}
+2025-09-02 14:50:55,619 ERROR API call attempt 2 failed for comment: good Is shining ???? well
+Traceback (most recent call last):
+  File "C:\Users\PC\Documents\My_VsCodes\Sentiment Analysis Project\code_folder\app.py", line 118, in classify_review
+    response = client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_utils\_utils.py", line 287, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\resources\chat\completions\completions.py", line 1087, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1256, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1044, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '50', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1756857600000'}, 'provider_name': None}}, 'user_id': 'user_2x5sP9DxRgy6m7TGgsyxdXbuuS8'}
+2025-09-02 14:51:00,647 ERROR API call attempt 3 failed for comment: good Is shining ???? well
+Traceback (most recent call last):
+  File "C:\Users\PC\Documents\My_VsCodes\Sentiment Analysis Project\code_folder\app.py", line 118, in classify_review
+    response = client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_utils\_utils.py", line 287, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\resources\chat\completions\completions.py", line 1087, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1256, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1044, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-min. ', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '16', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1756821060000'}, 'provider_name': None}}, 'user_id': 'user_2x5sP9DxRgy6m7TGgsyxdXbuuS8'}
+2025-09-02 14:51:04,179 ERROR API call attempt 1 failed for comment: good Its good
+Traceback (most recent call last):
+  File "C:\Users\PC\Documents\My_VsCodes\Sentiment Analysis Project\code_folder\app.py", line 118, in classify_review
+    response = client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_utils\_utils.py", line 287, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\resources\chat\completions\completions.py", line 1087, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1256, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1044, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-min. ', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '16', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1756821120000'}, 'provider_name': None}}, 'user_id': 'user_2x5sP9DxRgy6m7TGgsyxdXbuuS8'}
+2025-09-02 14:51:08,133 ERROR API call attempt 2 failed for comment: good Its good
+Traceback (most recent call last):
+  File "C:\Users\PC\Documents\My_VsCodes\Sentiment Analysis Project\code_folder\app.py", line 118, in classify_review
+    response = client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_utils\_utils.py", line 287, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\resources\chat\completions\completions.py", line 1087, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1256, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1044, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-min. ', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '16', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1756821120000'}, 'provider_name': None}}, 'user_id': 'user_2x5sP9DxRgy6m7TGgsyxdXbuuS8'}
+2025-09-02 14:51:13,902 ERROR API call attempt 3 failed for comment: good Its good
+Traceback (most recent call last):
+  File "C:\Users\PC\Documents\My_VsCodes\Sentiment Analysis Project\code_folder\app.py", line 118, in classify_review
+    response = client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_utils\_utils.py", line 287, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\resources\chat\completions\completions.py", line 1087, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1256, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1044, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '50', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1756857600000'}, 'provider_name': None}}, 'user_id': 'user_2x5sP9DxRgy6m7TGgsyxdXbuuS8'}
+2025-09-02 14:51:17,574 ERROR API call attempt 1 failed for comment: I like it The bulbs are good also the shoes light and smart  is a good product to my taste.
+Traceback (most recent call last):
+  File "C:\Users\PC\Documents\My_VsCodes\Sentiment Analysis Project\code_folder\app.py", line 118, in classify_review
+    response = client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_utils\_utils.py", line 287, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\resources\chat\completions\completions.py", line 1087, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1256, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1044, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '50', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1756857600000'}, 'provider_name': None}}, 'user_id': 'user_2x5sP9DxRgy6m7TGgsyxdXbuuS8'}
+2025-09-02 14:51:21,410 ERROR API call attempt 2 failed for comment: I like it The bulbs are good also the shoes light and smart  is a good product to my taste.
+Traceback (most recent call last):
+  File "C:\Users\PC\Documents\My_VsCodes\Sentiment Analysis Project\code_folder\app.py", line 118, in classify_review
+    response = client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_utils\_utils.py", line 287, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\resources\chat\completions\completions.py", line 1087, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1256, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1044, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '50', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1756857600000'}, 'provider_name': None}}, 'user_id': 'user_2x5sP9DxRgy6m7TGgsyxdXbuuS8'}
+2025-09-02 14:51:27,445 ERROR API call attempt 3 failed for comment: I like it The bulbs are good also the shoes light and smart  is a good product to my taste.
+Traceback (most recent call last):
+  File "C:\Users\PC\Documents\My_VsCodes\Sentiment Analysis Project\code_folder\app.py", line 118, in classify_review
+    response = client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_utils\_utils.py", line 287, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\resources\chat\completions\completions.py", line 1087, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1256, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\anaconda3\Lib\site-packages\openai\_base_client.py", line 1044, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-min. ', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '16', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1756821120000'}, 'provider_name': None}}, 'user_id': 'user_2x5sP9DxRgy6m7TGgsyxdXbuuS8'}
